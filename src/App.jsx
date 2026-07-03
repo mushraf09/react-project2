@@ -2,7 +2,10 @@
 import BlogSection from "./components/blog";
 import FeaturesSection from "./components/feature";
 import FeaturedProjects from "./components/featured-projects";
+import UseRef from "./components/useref";
+import ArrayObjectCard from "./components/arrayobject";
 import UseStateExample from "./UseStateExample";
+import UseEffectComp from "./components/hometask";
 import "./style.css";
 
 function App() {
@@ -11,6 +14,9 @@ function App() {
       <FeaturesSection />
       <BlogSection />
       <FeaturedProjects />
+      <ArrayObjectCard />
+      <UseEffectComp />
+      <UseRef />
       <UseStateExample />
     </div>
   );

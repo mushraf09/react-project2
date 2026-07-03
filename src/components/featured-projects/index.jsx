@@ -1,8 +1,8 @@
 import Image from "../image";
 import AnchorTag from "../Anchor-tag";
-import imgA from "../../assets/2.avif";
-import imgB from "../../assets/5.webp";
-import imgC from "../../assets/1.avif";
+import imgA from "../../assets/our 2.jpeg";
+import imgB from "../../assets/5.jpeg";
+import imgC from "../../assets/1.jpeg";
 
 const projects = [
   { id: 'p1', image: imgA, title: 'Minimal Furniture Shop', category: 'Web Design', link: '#' },
