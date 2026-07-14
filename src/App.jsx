@@ -6,6 +6,11 @@ import UseRef from "./components/useref";
 import ArrayObjectCard from "./components/arrayobject";
 import UseStateExample from "./UseStateExample";
 import UseEffectComp from "./components/hometask";
+import Student from "./components/containers/student";
+import StudentDetail from "./components/containers/StudentDetail";
+import welcomeDashboard from "./components/containers/welcomDashboard";
+import counter from "./components/Counter";
+
 import "./style.css";
 
 function App() {
@@ -15,9 +20,13 @@ function App() {
       <BlogSection />
       <FeaturedProjects />
       <ArrayObjectCard />
+      <Student />
+      <StudentDetail />
+      <welcomeDashboard />
       <UseEffectComp />
       <UseRef />
       <UseStateExample />
+      <counter />
     </div>
   );
 }
